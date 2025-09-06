@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy Now</title>
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #e6e6fa;
+    }
+
+  
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="d-flex justify-content-between align-items-center p-3">
+      <div>
+        <img src="Screenshot 2025-09-04 123106.png" alt="Logo" style="height:150px;">
+      </div>
+      <div class="d-flex align-items-center"style="gap:60px;">
+        <div class="search-box me-3 g-3">
+          <a href="#searchid"><input type="search" id="searchid" placeholder="Search here...">
+          <i class="bi bi-search"></i></a>
+        </div>
+        <a href="contact.html"><i class="bi bi-person me-3 g-3 text-dark"></i></a>
+        <a href="wishlist.html"><i class="bi bi-heart me-3 g-3 text-dark"></i></a>
+        <a href="cart.html"><i class="bi bi-cart text-dark"></i></a>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+      <div class="container-fluid justify-content-center">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#wedding Invitation">Wedding Invitation</a></li>
+
+          <!-- Special Occasions -->
+          <li class="nav-item">
+            <input type="radio" id="menu-1" name="accordion">
+            <label for="menu-1" class="nav-link">Special occasions</label>
+            <ul class="submenu">
+              <li>Birthday Invitations</li>
+              <li>Puperty Cards</li>
+              <li>Luxury Invitations</li>
+              <li>Ear Boring Cards</li>
+              <li>Engagement Cards</li>
+              <li>House Warming</li>
+              <li>Anniversary Cards</li>
+            </ul>
+          </li>
+
+          <!-- Theme Cards -->
+          <li class="nav-item">
+            <input type="radio" id="menu-2" name="accordion">
+            <label for="menu-2" class="nav-link">Theme Cards</label>
+            <ul class="submenu">
+              <li>Beach Theme Cards</li>
+              <li>Birde Theme Cards</li>
+              <li>Box Cards</li>
+              <li>Single Sheet Cards</li>
+            </ul>
+          </li>
+
+          <!-- Scroll Invitation -->
+          <li class="nav-item">
+            <input type="radio" id="menu-3" name="accordion">
+            <label for="menu-3" class="nav-link">Scroll Invitation</label>
+            <ul class="submenu">
+              <li>Small Size Scroll</li>
+              <li>Box Scroll</li>
+              <li>Only Scroll</li>
+              <li>High End Scroll</li>
+            </ul>
+          </li>
+
+          <!-- Digital Invitation -->
+          <li class="nav-item">
+            <input type="radio" id="menu-4" name="accordion">
+            <label for="menu-4" class="nav-link">Digital Invitation</label>
+            <ul class="submenu">
+              <li>Whatsapp Cards</li>
+              <li>Save the Date Cards</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <!-- Order Confirmed Circle Overlay -->
+<div class="overlay">
+  <div class="circle">
+    <!-- Curved Text -->
+    <svg viewBox="0 0 300 300">
+      <path id="curve"
+            d="M 50,150 A 100,100 0 0,1 250,150"
+            fill="transparent"/>
+      <text>
+        <textPath href="#curve" startOffset="20%">
+          ORDER CONFIRMED
+        </textPath>
+      </text>
+    </svg>
+
+    <!-- Center Tick GIF -->
+    <img src="tick.gif" alt="Tick" class="center-gif">
+
+    <!-- Decorative Images -->
+    <img src="download__19_-removebg-preview.png" class="decor butterfly1" alt="">
+    <img src="download__20_-removebg-preview.png" class="decor butterfly2" alt="">
+    <img src="download__18_-removebg-preview.png" class="decor flower1" alt="">
+    <img src="download__21_-removebg-preview.png" class="decor flower2" alt="">
+  </div>
+</div>
+
+  <section>
+      <!-- prduct buy -->
+      <div class="cardscontainerid" id="carddetails">
+        <div class="left">
+          <div class="product-images">
+            <img src="main-image.png" alt="Main Product Image">
+          </div>
+          <div class="thumbnails">
+            <img src="MarriageInvitationCard-BluePatternEmbossedAcrylicNameplateInvitationCar.webp" alt="Thumb1">
+            <img src="MarriageInvitationCard-BluePatternEmbossedAcrylicNameplateInvitationCar.webp" alt="Thumb2">
+            <img src="MarriageInvitationCard-BluePatternEmbossedAcrylicNameplateInvitationCar.webp" alt="Thumb3">
+          </div>
+        </div>
+
+        <div class="right">
+          <h2>The Blue Wedding Cards</h2>
+          <p>SKU Code: KN0054</p>
+          <div class="priceid">₹ 72.25 per unit</div>
+          <div class="qty">
+            QTY:
+            <button>-</button>
+            <input type="text" value="2" style="width: 30px; text-align: center;">
+            <button>+</button>
+          </div>
+          <div class="buy-buttons">
+            <button>Buy Now</button>
+            <button>Add to Cart</button>
+          </div>
+          <p style="font-size: 12px; color: #777;">Variants (Same size & material but different color/Theme)</p>
+
+          <h3>Description:</h3>
+          <p>The blue wedding card has embossed floral design with customized initial acrylic monogram. This invitation
+            card has holding insert and an envelope.</p>
+
+          <h3>Additional Information:</h3>
+          <div class="info-box">
+            <span><b>Height:</b> 25.5 cm</span>
+            <span><b>Width:</b> 12 cm</span>
+            <span><b>Weight:</b> 110 grams</span>
+          </div>
+
+          <h3>Additional Comments:</h3>
+          <p>Discounts are applied based on quantity at checkout.</p>
+        </div>
+      </div>
+  <main class="order-containerid">
+    <h2>Your Order</h2>
+    <p>Order ID: 356589190</p>
+    <p>Thank You! Your Order has been confirmed.</p>
+
+    <div class="order-detailsid">
+      <img src="product.jpg" alt="Product">
+      <div>
+        <p><strong>SKU:</strong> KSN0054</p>
+        <p><strong>SN:</strong> SN 54</p>
+        <p><strong>Price:</strong> Rs. 153.00</p>
+      </div>
+    </div>
+
+    <div class="summary">
+      <p>Subtotal: Rs. 153.00</p>
+      <p>Shipping: Rs. 00.00</p>
+      <p>Taxes: Rs. -</p>
+      <p><strong>Total: Rs. 148.00</strong></p>
+    </div>   
+     <a href="index.html" class="btnid">Continue Shopping</a>
+    
+  </main></section>
+
+     <!-- Footer -->
+     <footer>
+    <div class="footer" style="display: block;">
+      <div class="row">
+        <!-- Logo & Social -->
+        <div class="col-md-4 text-center">
+          <img src="Copy of download_23-removebg-preview.png" alt="Logo" style="height:100px; width:100px;"><br>
+          <p class="align-items-center">Largest Wedding<br> Cards Collections in <br>Chennai</p>
+          <p>Follow us with</p>
+         <div class="social-icons">
+        <img src="https://img.icons8.com/color/48/instagram-new.png"/>
+        <img src="https://img.icons8.com/color/48/facebook.png"/>
+        <img src="https://img.icons8.com/color/48/youtube.png"/>
+        <img src="https://img.icons8.com/color/48/whatsapp.png"/>
+      </div>
+        </div>
+
+        <!-- Information -->
+        <div class="col-md-3 mb-4">
+          <h5>Information</h5>
+          <a href="/aboutus.html">About Us</a>
+          <a href="/contactus.html">Contact Us</a>
+          <a href="/faq.html">FAQ</a>
+         <a href="/orderguide.html">How to order wedding invitation online?</a>
+        </div>
+
+        <!-- Quick Access -->
+        <div class="col-md-3 mb-4">
+          <h5>Quick Access</h5>
+          <a href="/weddingcard.html">Home</a>
+          <a href="/weddinginvitation.html">Wedding Cards</a>
+          <a href="/hinduwedding.html">Hindu Wedding Cards</a>
+        </div>
+
+
+        <!-- Contact Us -->
+        <div class="col-md-2 mb-4">
+          <h5>Contact Us</h5>
+          <p>+91 9876543210</p>
+          <p> wedtype@weddingcards.com</p>
+          <p>Operating hours: 10.00Am to 10.00Pm</p>
+          <p><b>Monday - Sunday</b></p>
+        </div>
+      </div>
+      
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        © Wed Knot Craft India Private Limited. All Rights Reserved.
+      </div>
+    </div>
+    </footer>
+</body>
+</html>
